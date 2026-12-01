@@ -1,0 +1,23 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Area58
+Label: Area58 Neural AI
+Suite: stabile
+Codename: stabile
+Architectures: all amd64
+Date: Tue, 01 Dec 2026 15:17:54 +0000
+Description: Aggiornamenti di Area58 Neural AI
+MD5Sum:
+ cc8ff2b580852dfa7a0771c71897d1f9             5028 Packages
+ 9d9ff05a37827c8b6c3a1236828e9674             1610 Packages.gz
+SHA256:
+ 75c231234070476923afbef716c1932d3a2a0773b45e35137cc796e0d5885583             5028 Packages
+ d30b11951f90add1a769c72f773d4801f9c902950bb75ac5c399c19171e5e844             1610 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iIoEARYKADIWIQSiQPSNZnubaoIpGA/br0SHij+uSQUCaw7mABQccGFjY2hldHRp
+QGFyZWE1OC5pdAAKCRDbr0SHij+uSSPpAP0aSlCP6KOjVdI67aXNyjjPMSd9Qvtn
+vFbJG8vt78/YoAD+IZYTou63LbAtbfuH/4msPC4KLe8hZP3+ZDnfj0Me8Qs=
+=FyED
+-----END PGP SIGNATURE-----
