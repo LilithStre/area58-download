@@ -57,23 +57,6 @@ Description: Area58 Neural AI - tutte le parti di Area58
  aggiornamenti.
 
 Package: area58-sfondi
-Version: 2026.11.21
-Architecture: all
-Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
-Installed-Size: 24644
-Filename: pool/area58-sfondi_2026.11.21_all.deb
-Size: 22711392
-MD5sum: 65cb19da967c2648f9c10bc63ebc4c71
-SHA1: 7419997ba2758b9eefca6f361e399115266bbd73
-SHA256: 667712e9a6649a5369557871e0b82ddb7afbf8507044c4b5728490c11c8c4d19
-Section: misc
-Priority: optional
-Description: Area58 - sfondi di serie
- Castel Camponeschi (foto di Lilith) con le luci della giornata e il
- meteo, l'orizzonte e l'acciaio di Area58. area58-giorno-notte sceglie
- da solo la variante giusta.
-
-Package: area58-sfondi
 Version: 2026.11.29
 Architecture: all
 Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
@@ -83,6 +66,23 @@ Size: 22719244
 MD5sum: 3953cede3047f4d0d4d7a72d8f0dd419
 SHA1: dc5300893c2238bcb6cf8a13f740afd7555dc786
 SHA256: d89f3b5cbb358d2f1d8f013bca611531a0c1d5aa29e7f925691b7b4fb975f843
+Section: misc
+Priority: optional
+Description: Area58 - sfondi di serie
+ Castel Camponeschi (foto di Lilith) con le luci della giornata e il
+ meteo, l'orizzonte e l'acciaio di Area58. area58-giorno-notte sceglie
+ da solo la variante giusta.
+
+Package: area58-sfondi
+Version: 2026.12.01.2
+Architecture: all
+Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
+Installed-Size: 26516
+Filename: pool/area58-sfondi_2026.12.01.2_all.deb
+Size: 24864248
+MD5sum: a57498f877ece81806c4edbaa351ec7a
+SHA1: 5d2467e73d1ee588dd1b6cf4ce4c046a58c64996
+SHA256: 6b776b9916f41320b19c74ee065fa301d3a7261d85f99a7093174b1bc61bb057
 Section: misc
 Priority: optional
 Description: Area58 - sfondi di serie
@@ -100,6 +100,23 @@ Size: 12169000
 MD5sum: 3ae6917c85831b1f3a8831e24b062665
 SHA1: 7ab714a205db80e10673577762de569c0e7c6256
 SHA256: 7c83618385acf0328f0578a3b19ef0585f45489dff16713db8c2725faf6918f9
+Section: graphics
+Priority: optional
+Description: Area58 - sfondo del Castello Camponeschi con le stagioni
+ Lo stesso castello, la stessa inquadratura: il prato cambia con le stagioni
+ (primavera, estate, autunno, inverno). area58-giorno-notte sceglie la
+ stagione dalla data; si spegne con stagioni=no in ~/.config/area58/giorno-notte.
+
+Package: area58-sfondi-stagioni
+Version: 1.6
+Architecture: all
+Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-neural-ai>
+Installed-Size: 15740
+Filename: pool/area58-sfondi-stagioni_1.6_all.deb
+Size: 14600720
+MD5sum: 6d0e1c6e5fd6540f21b907951e782c61
+SHA1: 8123df0d8766cffd2e07d721e166baa378dc0c2c
+SHA256: ae3ce8a65464ff43c05d67b583e0d149529c9d8d61b797012a90955a07bf4cc7
 Section: graphics
 Priority: optional
 Description: Area58 - sfondo del Castello Camponeschi con le stagioni
