@@ -1,3 +1,23 @@
+Package: area58-ai
+Version: 2026.12.01.1
+Architecture: all
+Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
+Installed-Size: 1332
+Depends: python3, python3-cryptography, zenity, curl, xdg-utils
+Filename: pool/area58-ai_2026.12.01.1_all.deb
+Size: 924544
+MD5sum: e054afe8086dcca5939fd06db6cef514
+SHA1: a52057695407b4a0b712d80304639cc8404f49a2
+SHA256: 9e07f15b2851ad54565b20bbfa12d38cceaaf229fea408377a56781a32c69fad
+Section: misc
+Priority: optional
+Description: Area58 - programmi AI
+ I programmi AI di Area58 Neural AI: Area58 Chat AI (nel browser e nel
+ terminale), Immagini AI, Video AI, Musica AI, Separa le tracce, il
+ catalogo dei componenti con il semaforo per questo computer, le
+ condizioni d'uso con l'attivazione. I motori e i modelli non sono qui:
+ si scaricano dal catalogo (Area58 - Componenti AI).
+
 Package: area58-desktop
 Version: 2026.11.21
 Architecture: all
@@ -49,6 +69,24 @@ Size: 1008
 MD5sum: b57e6d59253667760df2ff5676422e44
 SHA1: 4debc88031fc41c87817faccb77264dfde432b71
 SHA256: 198fc1b00c6090d852700537d27f5d23315ee1ee8ab1f840c765ede71d286975
+Section: misc
+Priority: optional
+Description: Area58 Neural AI - tutte le parti di Area58
+ Installa e tiene aggiornate tutte le parti di Area58 Neural AI. Non
+ toglierlo: senza, i pezzi nuovi di Area58 non arrivano con gli
+ aggiornamenti.
+
+Package: area58-neural-ai
+Version: 2026.12.01
+Architecture: all
+Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
+Installed-Size: 24
+Depends: area58-sfondi, area58-desktop, area58-ai
+Filename: pool/area58-neural-ai_2026.12.01_all.deb
+Size: 1016
+MD5sum: 87349cbd01ba70da53e8f1d7584dde2c
+SHA1: 4ed2c57b0f0e8b04559925fdf30f112fb9217b60
+SHA256: 853a006caeeced3853dbf85cb6bf23220cca37fbb021a324c1c7a11ab9cc3d1d
 Section: misc
 Priority: optional
 Description: Area58 Neural AI - tutte le parti di Area58
