@@ -3,11 +3,11 @@ Label: Area58 Neural AI
 Suite: stabile
 Codename: stabile
 Architectures: all amd64
-Date: Tue, 01 Dec 2026 15:39:57 +0000
+Date: Thu, 03 Dec 2026 15:27:23 +0000
 Description: Aggiornamenti di Area58 Neural AI
 MD5Sum:
- c62cf094b364731006029fe82fc08d2b             6540 Packages
- 8972d15e71160770c3899a155a55497a             2061 Packages.gz
+ 2c3e547183e88ed2618b75e102dfc6e2             6536 Packages
+ 4b5ec6b38d47153c9965bad974f5c63f             2051 Packages.gz
 SHA256:
- 3f2de62aeb0837868e9e60a9d3e7dca7a7186a5ff759c59c4191438857da9562             6540 Packages
- 19588b36ad265207ebb7e4c29cf2a653744ff19a28e5e069630ad1bd7c0de7a7             2061 Packages.gz
+ 1558eb0b9dc818a01cec7c16235b81932f4289bab0837b848f5dc7a1a9a4428e             6536 Packages
+ e136699c28eee99f0b0c1d47fca463f8527a1733c8d4075e2e9f133ecef4b403             2051 Packages.gz
