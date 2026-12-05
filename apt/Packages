@@ -19,26 +19,6 @@ Description: Area58 - programmi AI
  si scaricano dal catalogo (Area58 - Componenti AI).
 
 Package: area58-desktop
-Version: 2026.11.21
-Architecture: all
-Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
-Installed-Size: 524
-Depends: python3, python3-gi, zenity, dconf-cli
-Filename: pool/area58-desktop_2026.11.21_all.deb
-Size: 231464
-MD5sum: 83e454f6c67f6ee1fa6aebcf50f8948d
-SHA1: 0d431effd8093981d2b18f74a28344664c995fc6
-SHA256: 4add2c275d0a8832674a4655a8450ecdd0eb93ee0acb5c62f2ead575e00e6dc4
-Section: misc
-Priority: optional
-Description: Area58 - desktop
- Il desktop di Area58 Neural AI: tema chiaro di giorno e scuro di sera,
- sfondo che segue ora, meteo e stagioni, meteo nella barra e sul
- desktop, griglia Applicazioni, ventaglio delle AI, stemma del menu,
- temi del dock e scelte di serie. Il programma area58-giorno-notte già
- aperto passa alla versione nuova al prossimo accesso.
-
-Package: area58-desktop
 Version: 2026.12.03
 Architecture: all
 Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
@@ -49,6 +29,26 @@ Size: 231476
 MD5sum: 3f5a44970ce6e0a0927c18f0276ad487
 SHA1: 15382db6bcf94cfcb03b0b79c607cb61af001704
 SHA256: b02d96dfd9d7883c4bdc4887b2b1f07e687b6ae1e314c8b1f81f6980391deed1
+Section: misc
+Priority: optional
+Description: Area58 - desktop
+ Il desktop di Area58 Neural AI: tema chiaro di giorno e scuro di sera,
+ sfondo che segue ora, meteo e stagioni, meteo nella barra e sul
+ desktop, griglia Applicazioni, ventaglio delle AI, stemma del menu,
+ temi del dock e scelte di serie. Il programma area58-giorno-notte già
+ aperto passa alla versione nuova al prossimo accesso.
+
+Package: area58-desktop
+Version: 2026.12.05
+Architecture: all
+Maintainer: Area58 Neural AI <https://github.com/LilithStre/area58-download>
+Installed-Size: 544
+Depends: python3, python3-gi, zenity, dconf-cli
+Filename: pool/area58-desktop_2026.12.05_all.deb
+Size: 232276
+MD5sum: 754637c85e487690e31c284bcde87b0e
+SHA1: fd879249443fbed971eb5e413d1aef5f423f1607
+SHA256: aeac1cb6c17dfa9a48170d2f4a957b6c091139e9b3004d80310a798d57618bb7
 Section: misc
 Priority: optional
 Description: Area58 - desktop
